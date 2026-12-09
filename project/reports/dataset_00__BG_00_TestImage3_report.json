@@ -1,0 +1,868 @@
+{
+  "assembly_id": "dataset/00",
+  "real_image": "BG_00_TestImage3.png",
+  "cad_image": "FG_00.png",
+  "mask_image": "Mask_00_00.bmp",
+  "part_map_json": "0000.json",
+  "note": "Algorithmic prediction - no ground-truth presence labels were supplied with the dataset.",
+  "registration": {
+    "method": "ECC affine (gradient magnitude)",
+    "valid": true,
+    "sift_ratio_matches": 7,
+    "sift_ransac_inliers": 3,
+    "ecc_correlation": 0.6156,
+    "scale": 1.013,
+    "rotation_deg": -0.723,
+    "translation_px": 26.33,
+    "affine_cad_to_real_work": [
+      [
+        1.0196199417114258,
+        0.015850000083446503,
+        -25.527259826660156
+      ],
+      [
+        -0.009720000438392162,
+        1.0062099695205688,
+        6.460579872131348
+      ]
+    ]
+  },
+  "total_expected_parts": 32,
+  "total_present": 13,
+  "total_absent": 0,
+  "total_uncertain": 19,
+  "thresholds": {
+    "present_threshold": 0.4,
+    "present_min_coverage": 0.6,
+    "absent_threshold": 0.2,
+    "absent_max_coverage": 0.4,
+    "edge_tolerance_px": 2.5,
+    "part_search_px": 6,
+    "context_search_px": 30,
+    "min_visible_area_px": 1500
+  },
+  "components": [
+    {
+      "component": "side_cover",
+      "stencil_value": 1,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 4333,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "box",
+      "stencil_value": 2,
+      "status": "PRESENT",
+      "confidence": 0.688,
+      "reason": "CAD outline found all round the expected location: outline support 0.59 (same-orientation 64%, perpendicular clutter 5%), angular coverage 75%.",
+      "cad_visible_area_px": 2676068,
+      "cad_raw_mask_px": 2672169,
+      "cad_bbox_xywh": [
+        1255,
+        193,
+        1820,
+        1928
+      ],
+      "template_points": 840,
+      "match_score": 0.5857,
+      "raw_oriented_score": 0.5393,
+      "parallel_edge_support": 0.6393,
+      "perpendicular_edge_support": 0.0536,
+      "sector_coverage": 0.75,
+      "best_offset_px": [
+        0,
+        3
+      ],
+      "best_rotation_deg": 0.0,
+      "best_scale": 1.0,
+      "pose_centre_work_px": [
+        1045.8,
+        515.2
+      ],
+      "context_offset_px": [
+        0,
+        0
+      ],
+      "context_score": null,
+      "supplementary_ssim": 0.6162
+    },
+    {
+      "component": "slanted_plate",
+      "stencil_value": 3,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 358,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "small_washer_2",
+      "stencil_value": 4,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 700,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "small_washer_1",
+      "stencil_value": 5,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 531,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "large_washer_5",
+      "stencil_value": 6,
+      "status": "PRESENT",
+      "confidence": 0.643,
+      "reason": "CAD outline found all round the expected location: outline support 0.64 (same-orientation 64%, perpendicular clutter 0%), angular coverage 71%.",
+      "cad_visible_area_px": 14190,
+      "cad_raw_mask_px": 14443,
+      "cad_bbox_xywh": [
+        1518,
+        1897,
+        234,
+        159
+      ],
+      "template_points": 387,
+      "match_score": 0.6382,
+      "raw_oriented_score": 0.6305,
+      "parallel_edge_support": 0.6382,
+      "perpendicular_edge_support": 0.0,
+      "sector_coverage": 0.7143,
+      "best_offset_px": [
+        -7,
+        6
+      ],
+      "best_rotation_deg": 5.0,
+      "best_scale": 1.0,
+      "pose_centre_work_px": [
+        817.1,
+        980.1
+      ],
+      "context_offset_px": [
+        -11,
+        3
+      ],
+      "context_score": 0.4871,
+      "supplementary_ssim": 0.2671
+    },
+    {
+      "component": "large_washer_4",
+      "stencil_value": 7,
+      "status": "PRESENT",
+      "confidence": 0.737,
+      "reason": "CAD outline found all round the expected location: outline support 0.52 (same-orientation 55%, perpendicular clutter 3%), angular coverage 88%.",
+      "cad_visible_area_px": 25800,
+      "cad_raw_mask_px": 25535,
+      "cad_bbox_xywh": [
+        1405,
+        919,
+        285,
+        258
+      ],
+      "template_points": 677,
+      "match_score": 0.5185,
+      "raw_oriented_score": 0.5406,
+      "parallel_edge_support": 0.548,
+      "perpendicular_edge_support": 0.0295,
+      "sector_coverage": 0.875,
+      "best_offset_px": [
+        -5,
+        1
+      ],
+      "best_rotation_deg": -10.0,
+      "best_scale": 1.0,
+      "pose_centre_work_px": [
+        765.2,
+        525.4
+      ],
+      "context_offset_px": [
+        1,
+        6
+      ],
+      "context_score": 0.3894,
+      "supplementary_ssim": 0.3215
+    },
+    {
+      "component": "large_washer_3",
+      "stencil_value": 8,
+      "status": "PRESENT",
+      "confidence": 0.821,
+      "reason": "CAD outline found all round the expected location: outline support 0.59 (same-orientation 59%, perpendicular clutter 0%), angular coverage 86%.",
+      "cad_visible_area_px": 12793,
+      "cad_raw_mask_px": 12775,
+      "cad_bbox_xywh": [
+        2553,
+        1851,
+        230,
+        172
+      ],
+      "template_points": 381,
+      "match_score": 0.5932,
+      "raw_oriented_score": 0.6142,
+      "parallel_edge_support": 0.5932,
+      "perpendicular_edge_support": 0.0,
+      "sector_coverage": 0.8571,
+      "best_offset_px": [
+        -9,
+        7
+      ],
+      "best_rotation_deg": 0.0,
+      "best_scale": 1.0,
+      "pose_centre_work_px": [
+        1336.3,
+        952.8
+      ],
+      "context_offset_px": [
+        -8,
+        5
+      ],
+      "context_score": 0.4764,
+      "supplementary_ssim": 0.2833
+    },
+    {
+      "component": "large_washer_2",
+      "stencil_value": 9,
+      "status": "PRESENT",
+      "confidence": 0.757,
+      "reason": "CAD outline found all round the expected location: outline support 0.53 (same-orientation 53%, perpendicular clutter 0%), angular coverage 86%.",
+      "cad_visible_area_px": 17413,
+      "cad_raw_mask_px": 17200,
+      "cad_bbox_xywh": [
+        2040,
+        1433,
+        252,
+        208
+      ],
+      "template_points": 475,
+      "match_score": 0.5284,
+      "raw_oriented_score": 0.5411,
+      "parallel_edge_support": 0.5284,
+      "perpendicular_edge_support": 0.0,
+      "sector_coverage": 0.8571,
+      "best_offset_px": [
+        -8,
+        7
+      ],
+      "best_rotation_deg": 0.0,
+      "best_scale": 1.0,
+      "pose_centre_work_px": [
+        1080.1,
+        757.5
+      ],
+      "context_offset_px": [
+        -11,
+        1
+      ],
+      "context_score": 0.397,
+      "supplementary_ssim": 0.2494
+    },
+    {
+      "component": "large_washer_1",
+      "stencil_value": 10,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "reason": "CAD outline found all round the expected location: outline support 0.67 (same-orientation 67%, perpendicular clutter 0%), angular coverage 100%.",
+      "cad_visible_area_px": 23881,
+      "cad_raw_mask_px": 23418,
+      "cad_bbox_xywh": [
+        2658,
+        879,
+        278,
+        256
+      ],
+      "template_points": 619,
+      "match_score": 0.6656,
+      "raw_oriented_score": 0.6898,
+      "parallel_edge_support": 0.6656,
+      "perpendicular_edge_support": 0.0,
+      "sector_coverage": 1.0,
+      "best_offset_px": [
+        -5,
+        7
+      ],
+      "best_rotation_deg": 0.0,
+      "best_scale": 1.0,
+      "pose_centre_work_px": [
+        1397.0,
+        495.9
+      ],
+      "context_offset_px": [
+        -3,
+        5
+      ],
+      "context_score": 0.346,
+      "supplementary_ssim": 0.3628
+    },
+    {
+      "component": "M10_nuts_5",
+      "stencil_value": 11,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 291,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "M10_nuts_4",
+      "stencil_value": 12,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 211,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "M10_nuts_3",
+      "stencil_value": 13,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 199,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "M10_nuts_2",
+      "stencil_value": 14,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 72,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "M10_nuts_1",
+      "stencil_value": 15,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 105,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "M8_nuts_3",
+      "stencil_value": 16,
+      "status": "UNCERTAIN",
+      "confidence": 0.25,
+      "reason": "Ambiguous evidence between thresholds: outline support 0.30 (same-orientation 30%, perpendicular clutter 0%), angular coverage 50%.",
+      "cad_visible_area_px": 6610,
+      "cad_raw_mask_px": 6916,
+      "cad_bbox_xywh": [
+        2577,
+        634,
+        72,
+        112
+      ],
+      "template_points": 165,
+      "match_score": 0.297,
+      "raw_oriented_score": 0.2182,
+      "parallel_edge_support": 0.297,
+      "perpendicular_edge_support": 0.0,
+      "sector_coverage": 0.5,
+      "best_offset_px": [
+        21,
+        -21
+      ],
+      "best_rotation_deg": -20.0,
+      "best_scale": 0.9,
+      "pose_centre_work_px": [
+        1301.6,
+        338.3
+      ],
+      "context_offset_px": [
+        25,
+        -15
+      ],
+      "context_score": 0.3484,
+      "supplementary_ssim": 0.0771
+    },
+    {
+      "component": "M8_nuts_6",
+      "stencil_value": 17,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 267,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "M8_nuts_5",
+      "stencil_value": 18,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 114,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "M8_nuts_4",
+      "stencil_value": 19,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 84,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "M8_nuts_1",
+      "stencil_value": 20,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 394,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "M8_nuts_2",
+      "stencil_value": 21,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 109,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "stencil_value": 22,
+      "status": "PRESENT",
+      "confidence": 0.688,
+      "reason": "CAD outline found all round the expected location: outline support 0.60 (same-orientation 60%, perpendicular clutter 0%), angular coverage 75%.",
+      "cad_visible_area_px": 20446,
+      "cad_raw_mask_px": 20258,
+      "cad_bbox_xywh": [
+        2589,
+        1883,
+        174,
+        159
+      ],
+      "template_points": 238,
+      "match_score": 0.605,
+      "raw_oriented_score": 0.6345,
+      "parallel_edge_support": 0.605,
+      "perpendicular_edge_support": 0.0,
+      "sector_coverage": 0.75,
+      "best_offset_px": [
+        -10,
+        11
+      ],
+      "best_rotation_deg": 25.0,
+      "best_scale": 0.9,
+      "pose_centre_work_px": [
+        1342.9,
+        973.6
+      ],
+      "context_offset_px": [
+        -7,
+        5
+      ],
+      "context_score": 0.4884,
+      "supplementary_ssim": 0.3021
+    },
+    {
+      "component": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "stencil_value": 23,
+      "status": "PRESENT",
+      "confidence": 0.531,
+      "reason": "CAD outline found all round the expected location: outline support 0.47 (same-orientation 47%, perpendicular clutter 0%), angular coverage 62%.",
+      "cad_visible_area_px": 25032,
+      "cad_raw_mask_px": 24811,
+      "cad_bbox_xywh": [
+        2080,
+        1471,
+        180,
+        183
+      ],
+      "template_points": 268,
+      "match_score": 0.4739,
+      "raw_oriented_score": 0.5075,
+      "parallel_edge_support": 0.4739,
+      "perpendicular_edge_support": 0.0,
+      "sector_coverage": 0.625,
+      "best_offset_px": [
+        -13,
+        1
+      ],
+      "best_rotation_deg": -15.0,
+      "best_scale": 1.0,
+      "pose_centre_work_px": [
+        1084.2,
+        776.2
+      ],
+      "context_offset_px": [
+        -11,
+        1
+      ],
+      "context_score": 0.397,
+      "supplementary_ssim": 0.223
+    },
+    {
+      "component": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "stencil_value": 24,
+      "status": "PRESENT",
+      "confidence": 0.679,
+      "reason": "CAD outline found all round the expected location: outline support 0.49 (same-orientation 52%, perpendicular clutter 3%), angular coverage 75%.",
+      "cad_visible_area_px": 30948,
+      "cad_raw_mask_px": 30763,
+      "cad_bbox_xywh": [
+        2698,
+        931,
+        219,
+        194
+      ],
+      "template_points": 292,
+      "match_score": 0.4897,
+      "raw_oriented_score": 0.5137,
+      "parallel_edge_support": 0.524,
+      "perpendicular_edge_support": 0.0342,
+      "sector_coverage": 0.75,
+      "best_offset_px": [
+        -15,
+        6
+      ],
+      "best_rotation_deg": 20.0,
+      "best_scale": 1.1,
+      "pose_centre_work_px": [
+        1402.7,
+        505.9
+      ],
+      "context_offset_px": [
+        -12,
+        7
+      ],
+      "context_score": 0.3818,
+      "supplementary_ssim": 0.2616
+    },
+    {
+      "component": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "stencil_value": 25,
+      "status": "PRESENT",
+      "confidence": 0.505,
+      "reason": "CAD outline found all round the expected location: outline support 0.40 (same-orientation 40%, perpendicular clutter 0%), angular coverage 62%.",
+      "cad_visible_area_px": 31743,
+      "cad_raw_mask_px": 31493,
+      "cad_bbox_xywh": [
+        1450,
+        962,
+        192,
+        214
+      ],
+      "template_points": 303,
+      "match_score": 0.4026,
+      "raw_oriented_score": 0.4389,
+      "parallel_edge_support": 0.4026,
+      "perpendicular_edge_support": 0.0,
+      "sector_coverage": 0.625,
+      "best_offset_px": [
+        -2,
+        6
+      ],
+      "best_rotation_deg": -15.0,
+      "best_scale": 1.0,
+      "pose_centre_work_px": [
+        764.6,
+        533.4
+      ],
+      "context_offset_px": [
+        0,
+        6
+      ],
+      "context_score": 0.3638,
+      "supplementary_ssim": 0.3246
+    },
+    {
+      "component": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "stencil_value": 26,
+      "status": "PRESENT",
+      "confidence": 0.844,
+      "reason": "CAD outline found all round the expected location: outline support 0.63 (same-orientation 63%, perpendicular clutter 0%), angular coverage 88%.",
+      "cad_visible_area_px": 20290,
+      "cad_raw_mask_px": 20102,
+      "cad_bbox_xywh": [
+        1554,
+        1931,
+        159,
+        161
+      ],
+      "template_points": 248,
+      "match_score": 0.6331,
+      "raw_oriented_score": 0.6452,
+      "parallel_edge_support": 0.6331,
+      "perpendicular_edge_support": 0.0,
+      "sector_coverage": 0.875,
+      "best_offset_px": [
+        -7,
+        6
+      ],
+      "best_rotation_deg": 15.0,
+      "best_scale": 0.9,
+      "pose_centre_work_px": [
+        816.8,
+        1002.5
+      ],
+      "context_offset_px": [
+        -9,
+        3
+      ],
+      "context_score": 0.5362,
+      "supplementary_ssim": 0.3428
+    },
+    {
+      "component": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "stencil_value": 27,
+      "status": "PRESENT",
+      "confidence": 0.688,
+      "reason": "CAD outline found all round the expected location: outline support 0.76 (same-orientation 76%, perpendicular clutter 0%), angular coverage 75%.",
+      "cad_visible_area_px": 3229,
+      "cad_raw_mask_px": 3107,
+      "cad_bbox_xywh": [
+        1244,
+        889,
+        37,
+        132
+      ],
+      "template_points": 143,
+      "match_score": 0.7622,
+      "raw_oriented_score": 0.6713,
+      "parallel_edge_support": 0.7622,
+      "perpendicular_edge_support": 0.0,
+      "sector_coverage": 0.75,
+      "best_offset_px": [
+        4,
+        3
+      ],
+      "best_rotation_deg": 5.0,
+      "best_scale": 0.9,
+      "pose_centre_work_px": [
+        619.1,
+        477.7
+      ],
+      "context_offset_px": [
+        3,
+        3
+      ],
+      "context_score": 0.5461,
+      "supplementary_ssim": 0.0836
+    },
+    {
+      "component": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "stencil_value": 28,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (only anti-aliasing fringe pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 18,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "stencil_value": 29,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (no pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 0,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "stencil_value": 30,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (no pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 0,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "stencil_value": 31,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "reason": "Not visible in the CAD view (no pixels in the mask; part is occluded from this viewpoint) - cannot be verified from this photograph.",
+      "cad_visible_area_px": 0,
+      "cad_raw_mask_px": 0,
+      "cad_bbox_xywh": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "template_points": 0
+    },
+    {
+      "component": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "stencil_value": 32,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "reason": "CAD outline found all round the expected location: outline support 0.77 (same-orientation 82%, perpendicular clutter 6%), angular coverage 100%.",
+      "cad_visible_area_px": 5729,
+      "cad_raw_mask_px": 5565,
+      "cad_bbox_xywh": [
+        2494,
+        660,
+        98,
+        64
+      ],
+      "template_points": 145,
+      "match_score": 0.7655,
+      "raw_oriented_score": 0.7379,
+      "parallel_edge_support": 0.8207,
+      "perpendicular_edge_support": 0.0552,
+      "sector_coverage": 1.0,
+      "best_offset_px": [
+        29,
+        -15
+      ],
+      "best_rotation_deg": 5.0,
+      "best_scale": 0.9,
+      "pose_centre_work_px": [
+        1266.3,
+        339.5
+      ],
+      "context_offset_px": [
+        25,
+        -15
+      ],
+      "context_score": 0.3484,
+      "supplementary_ssim": 0.0276
+    }
+  ],
+  "dataset_inspection": [
+    "Assembly: dataset/00",
+    "CAD  FG_00.png: (3024, 4032, 4) uint8",
+    "Mask Mask_00_00.bmp: (3024, 4032, 3) uint8",
+    "  format: 3-channel, stencil value stored in the R channel only (others 0)",
+    "Real BG_00.png: (3024, 4032, 4) uint8",
+    "Real BG_00_TestImage.png: (3024, 4032, 4) uint8",
+    "Real BG_00_TestImage2.png: (3024, 4032, 4) uint8",
+    "Real BG_00_TestImage3.png: (3024, 4032, 4) uint8",
+    "JSON 0000.json: 32 parts, values 1..32",
+    "Mask unique non-zero values: 29",
+    "In JSON but 0 px in mask: [29, 30, 31]",
+    "In mask but not in JSON: none",
+    "Only anti-aliasing fringe pixels (removed): [1, 3, 4, 5, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 28]",
+    "Visible parts after fringe cleaning: 14"
+  ]
+}

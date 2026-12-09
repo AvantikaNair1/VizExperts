@@ -1,0 +1,9 @@
+# Core pipeline (versions tested on Python 3.14, Windows 11)
+opencv-python>=4.8      # tested with 5.1.0
+numpy>=1.26             # tested with 2.5.5
+matplotlib>=3.8         # tested with 3.11.2
+scikit-image>=0.22      # tested with 0.26.0 (SSIM, reported as a supplementary signal only)
+scipy>=1.11             # tested with 1.18.1 (nearest-label fill when cleaning the stencil mask)
+
+# Only needed to download the dataset from Google Drive
+gdown>=5.0              # tested with 6.5.2

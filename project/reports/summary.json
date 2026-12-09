@@ -1,0 +1,58 @@
+[
+  {
+    "assembly_id": "dataset/00",
+    "real_image": "BG_00.png",
+    "total_expected_parts": 32,
+    "total_present": 13,
+    "total_absent": 0,
+    "total_uncertain": 19,
+    "absent_parts": [],
+    "registration": "ECC affine (gradient magnitude)"
+  },
+  {
+    "assembly_id": "dataset/00",
+    "real_image": "BG_00_TestImage.png",
+    "total_expected_parts": 32,
+    "total_present": 11,
+    "total_absent": 2,
+    "total_uncertain": 19,
+    "absent_parts": [
+      "large_washer_1",
+      "hex nut style 1 gradeab_iso-7_BRep_1.021"
+    ],
+    "registration": "ECC affine (gradient magnitude)"
+  },
+  {
+    "assembly_id": "dataset/00",
+    "real_image": "BG_00_TestImage2.png",
+    "total_expected_parts": 32,
+    "total_present": 12,
+    "total_absent": 0,
+    "total_uncertain": 20,
+    "absent_parts": [],
+    "registration": "ECC affine (gradient magnitude)"
+  },
+  {
+    "assembly_id": "dataset/00",
+    "real_image": "BG_00_TestImage3.png",
+    "total_expected_parts": 32,
+    "total_present": 13,
+    "total_absent": 0,
+    "total_uncertain": 19,
+    "absent_parts": [],
+    "registration": "ECC affine (gradient magnitude)"
+  },
+  {
+    "assembly_id": "TestCase2/00",
+    "real_image": "BG_00.png",
+    "total_expected_parts": 32,
+    "total_present": 5,
+    "total_absent": 2,
+    "total_uncertain": 25,
+    "absent_parts": [
+      "Bolts_M8_2",
+      "Bolts_M8_1"
+    ],
+    "registration": "ECC affine (gradient magnitude)"
+  }
+]
