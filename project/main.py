@@ -721,7 +721,13 @@ def classify(part: CadPart, ev: dict, registration_valid: bool, cfg: dict) -> tu
         # Neither decision is supported; a fixed low confidence flags it for manual review.
         conf = 0.25
         status, reason = "UNCERTAIN", f"Ambiguous evidence between thresholds: {evidence}."
-    if not registration_valid and status != "UNCERTAIN":
+    if not registration_valid and status == "ABSENT":
+        # Without a valid CAD->photo alignment the expected location itself is unknown, so a
+        # missing outline is not evidence of a missing part (wrong photo, failed alignment).
+        status, conf = "UNCERTAIN", 0.25
+        reason = f"Global registration failed - expected location unreliable, cannot claim absence ({evidence})."
+    elif not registration_valid and status == "PRESENT":
+        # Positive outline evidence remains meaningful, but with reduced confidence.
         conf *= 0.6
         reason += " Global registration unreliable - confidence reduced."
     return status, round(float(max(conf, 0.0)), 3), reason

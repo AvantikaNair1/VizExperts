@@ -125,7 +125,7 @@ therefore uses **shape (outline) evidence**:
 |---|---|
 | PRESENT | score ≥ 0.40 **and** coverage ≥ 0.60 |
 | ABSENT | score ≤ 0.20 **or** coverage ≤ 0.40 |
-| UNCERTAIN | anything in between, *or* the part is not visible in the CAD view, *or* < 1500 px visible |
+| UNCERTAIN | anything in between, *or* the part is not visible in the CAD view, *or* < 1500 px visible, *or* global registration failed (an ABSENT verdict is never issued without a valid alignment) |
 
 **How the thresholds were chosen.** I picked them by inspecting score and coverage distributions on
 24 part instances whose state I established visually: 19 present, 5 missing. The scale range (±10%)
@@ -204,15 +204,16 @@ parts score 0.49–0.56 and present ones 0.22–0.44, so it is reported but neve
 - **The scribble edit (TestImage3) is missed.** Hand-drawn strokes on top of the washer produce
   continuous, partly hexagon-aligned edges that pass both the continuity and coverage tests. A
   material/appearance cue (metal vs paint) or a learned verifier would be needed.
-- **Thresholds come from this small dataset** (24 labelled instances, no held-out set). Treat them
+- **Thresholds come from this small dataset** (24 instances whose state I judged visually, no held-out set). Treat them
   as a starting point.
 - **Low-contrast outlines** (light grey bolt on light grey plate) give weak Canny edges. Such parts
   come out UNCERTAIN instead of PRESENT: a safe failure, but it needs a human.
 - **Hidden parts cannot be verified from one view.** 18 of 32 (assembly 1) and 24 of 32 (TestCase2)
   listed parts are invisible or only anti-aliasing fringes in this CAD view.
 - **The approach assumes the photo is taken from roughly the rendered viewpoint.** That is the case
-  in this dataset. A very different viewpoint needs a pose estimate and re-render (see
-  architecture.md).
+  in this dataset. If the photo cannot be aligned (very different viewpoint, wrong assembly), the
+  registration check fails and every part is reported UNCERTAIN rather than ABSENT; a pose
+  estimate and re-render would be needed (see architecture.md).
 - **Occlusion ownership is a 2-D heuristic** (smaller part inside a larger part is in front). The
   correct source would be depth from the CAD renderer.
 - **Presence only.** A part found at a slightly wrong place or rotation is still PRESENT. Position,
